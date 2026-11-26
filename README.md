@@ -2,6 +2,8 @@
 
 Public records and a repeatable method for checking technical search issues. The project records establish the scope Vista published for each engagement.
 
+[![Technical SEO verification](assets/technical-seo-checks.png)](assets/technical-seo-checks.png)
+
 ## Project evidence
 
 | Industry | Documented work | Source |
